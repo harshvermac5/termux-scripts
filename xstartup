@@ -1,0 +1,11 @@
+#!/data/data/com.termux/files/usr/bin/sh
+## This file is executed during VNC server startup.
+
+# Start the XFCE
+xfce4-session &
+# Give XFCE two seconds to start before launching Chromium
+sleep 2
+
+# Start Chromium in fullscreen (optional) or normal
+chromium-browser --no-sandbox --start-maximized &
+

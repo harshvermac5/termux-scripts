@@ -1,0 +1,8 @@
+#!/data/data/com.termux/files/usr/bin/sh
+
+# Run primary script silently
+/data/data/com.termux/files/usr/bin/sh \
+  /data/data/com.termux/files/home/start-ssh-server.sh \
+  >/dev/null 2>&1 &
+
+exit 0

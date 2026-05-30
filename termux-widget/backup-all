@@ -1,0 +1,16 @@
+#!/data/data/com.termux/files/usr/bin/sh
+
+LOGFILE="/data/data/com.termux/files/home/widget-run.log"
+
+{
+    echo "=================================================="
+    echo "Run started: $(date '+%Y-%m-%d %H:%M:%S')"
+
+    /data/data/com.termux/files/home/rsync-backup-termux.sh 6
+
+    echo "Run finished: $(date '+%Y-%m-%d %H:%M:%S')"
+    echo
+} >> "$LOGFILE" 2>&1
+
+exit 0
+
